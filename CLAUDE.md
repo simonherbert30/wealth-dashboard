@@ -67,9 +67,11 @@ cloud, then before working locally again copy git's `index.html` back onto the O
 ## Key domain facts
 - **Salva 40** = flat at Carrer de Salvà 40, Poble‑sec, Barcelona. Bought 24 Apr 2026 for
   €340k, 50/50 with Luciana, €272k CaixaBank mortgage. Surfaces: 67,45 m² útil / 75–76 m²
-  registry / ~86 m² built. Carried at the **average of the two appraisals, €337.781,85**;
-  Simon's 50% = **€168.890,92**, marked across the whole net‑worth history
-  (`propRevalV1` marked it to TINSA alone, `propRevalV2` to the average).
+  registry / ~86 m² built. Carried at the **average of three valuations, €346.854,56**;
+  Simon's 50% = **€173.427,28**, marked across the whole net‑worth history
+  (`propRevalV1` → TINSA alone, `propRevalV2` → TINSA/Tecnocasa average, `propRevalV3`
+  → the three‑way average with Housfy). `propValue` is **derived** from the
+  `VALUATIONS` array (the non‑`paid` entries, averaged, halved), not typed in.
 - **Deployment plan** (Investments): €30k (Jun 2026), €15k (Jul), €15k (Aug) done, then €5k
   VWCE/month + €2k bonds + €1k gold for the first 5 forward months — Sep 2026 through
   **May 2027**, €120k in all. Anchored to a fixed `_f0` so month labels don't drift;
@@ -106,7 +108,7 @@ cloud, then before working locally again copy git's `index.html` back onto the O
   prescribes. ISD prescription = gift date + 30 business days + 4 years (STS 30‑11‑2020).
   **€155k is "safe" ≈ 6 Nov 2028** (all 2023–2024 gifts prescribed) — the Gifts tab has a
   live countdown card to that date.
-- **Valuations — three numbers, do not conflate them.** TINSA **€380.564** (24 Feb 2026) is
+- **Valuations — four numbers, do not conflate them.** TINSA **€380.564** (24 Feb 2026) is
   the regulated mortgage appraisal. He **paid €340.000** (24 Apr 2026). **Tecnocasa**, an
   estate agent, valued it at **€280.000–310.000** (3.500–3.875 €/m² on 80 m²) on
   **30 Oct 2026** as a recommended *asking* range — non‑binding, ~30‑day validity, no legal
@@ -122,6 +124,23 @@ cloud, then before working locally again copy git's `index.html` back onto the O
   badge, the Tecnocasa card, the gross rental yield — now ≈4,8% — and the rental
   footnote) was updated with it; **grep for the old 190.282 / 190281 before assuming
   otherwise.**
+  **Housfy** (30 Nov 2026) is an **automatic online estimate** (AVM, no visit):
+  **€365.000**, quick sale €347.000 → maximum €420.000, 4.866,67 €/m² on 75 m²; rent
+  €1.300/mo (€1.000–1.450, 17,32 €/m²), within €45 of the tab's own Generalitat‑based
+  ≈€1.345. It prices the flat ~12% above the official 4.357 €/m² barrio average — the
+  mirror image of Tecnocasa's under‑pricing. **Simon chose (30 Nov 2026) to carry the
+  average of all three valuations** (TINSA, Tecnocasa midpoint, Housfy) =
+  **€346.854,56**, his half **€173.427,28** (+€4.536,36 vs the two‑way average, 2% over
+  what he paid). Salva 40 → Market & value has a Housfy section and an **“Every valuation
+  on one line”** strip (`#valStrip`, built in `initStatic()` from `VALUATIONS`): estimates
+  in one neutral, the carried value alone in brass `#E2C27F` (a lighter brass step:
+  `--brass` sits at ΔE 14,8 against `--muted`, under the 15 floor). Gross rental yield is
+  now ≈4,7%. Privacy: the Salva 40 property card **already** shows the floor/door
+  (`3º 1ª`), the finca number and the cadastral reference — pre‑existing, and flagged to
+  Simon on 30 Nov 2026 since this repo is public; removing them is his call, and they
+  would stay in git history regardless. Don't add more identifiers of that kind.
+  Adding a valuation: append to `VALUATIONS`, add a `propRevalV4` copy of V3, and grep the
+  Market & value copy for the old figures (346.855 / 173.427), which are quoted in text.
 - **Demo login (7 Oct 2026)** — rebuilt from the friend‑mode code that was removed on
   16 Sep and left dead; the identifiers are now `demoMode` / `DEMO_PW` /
   `publishDemoMirror`. A **View the demo** button sits under Unlock on the gate
