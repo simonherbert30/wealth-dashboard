@@ -76,8 +76,8 @@ cloud, then before working locally again copy git's `index.html` back onto the O
   VWCE/month + €2k bonds + €1k gold for the first 5 forward months — Sep 2026 through
   **May 2027**, €120k in all. Anchored to a fixed `_f0` so month labels don't drift;
   **`_doneThru` in `buildDeploy()` is the only thing to bump** as each month is deployed
-  (**Nov 2026 deployed** as of 5 Nov 2026 — €84k done, €36k left: €30k VWCE + €4k bonds
-  + €2k gold), and every “deployed / still to deploy” figure derives from it, the KPI card
+  (**Dec 2026 deployed** as of 3 Dec 2026 — €92k done, €28k left: €25k VWCE + €2k bonds
+  + €1k gold), and every “deployed / still to deploy” figure derives from it, the KPI card
   and the dip card's Phase 1 included.
 - **Dip‑buy card** (Investments, reworked 5 Nov 2026). Phase 1 now reads off `buildDeploy()`
   too — last month, months left and € left are all derived, after its hardcoded “through
