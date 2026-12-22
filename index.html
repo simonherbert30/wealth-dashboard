@@ -1731,7 +1731,7 @@ body.locked .gate{display:flex}
     <button class="btn-primary" id="gateGo">Unlock</button>
     <button class="btn-demo" id="gateDemo">View the demo</button>
     <div class="gate-err" id="gateErr"></div>
-    <p class="gate-note">Your data is encrypted with this password on your device before it is stored or synced — it never leaves your browser readable. There is no reset: if you forget the password, only an exported backup can restore your data.<br><span style="opacity:.7">Build 3 Dec 2026 · dec-deployed · housfy-avg3 · upd-degiro · inv-table</span></p>
+    <p class="gate-note">Your data is encrypted with this password on your device before it is stored or synced — it never leaves your browser readable. There is no reset: if you forget the password, only an exported backup can restore your data.<br><span style="opacity:.7">Build 22 Dec 2026 · payslips-aug-dec · dec-deployed · housfy-avg3 · upd-degiro</span></p>
   </div>
 </div>
 
@@ -1834,7 +1834,7 @@ body.locked .gate{display:flex}
   ];
   /* income per month: [ym, total, extra-pay portion, meal-voucher portion]
      total = net cash (líquido) + Edenred meal vouchers (spendable card → counted as income) */
-  const INCOME_SEED=[["2022-07",2093.92,0.0,0.0],["2022-08",2327.74,0.0,0.0],["2022-09",2378.26,0.0,240.0],["2022-10",2378.26,0.0,240.0],["2022-11",2345.75,0.0,240.0],["2022-12",3515.88,1190.83,240.0],["2023-01",2998.46,0.0,240.0],["2023-02",2407.94,0.0,240.0],["2023-03",2416.08,0.0,240.0],["2023-04",2416.08,0.0,240.0],["2023-05",2416.08,0.0,240.0],["2023-06",4843.66,2427.58,240.0],["2023-07",2416.08,0.0,240.0],["2023-08",2416.08,0.0,240.0],["2023-09",2416.08,0.0,240.0],["2023-10",2416.08,0.0,240.0],["2023-11",2416.08,0.0,240.0],["2023-12",4836.26,2447.98,240.0],["2024-01",2467.46,0.0,240.0],["2024-02",2461.11,0.0,240.0],["2024-03",2469.28,0.0,240.0],["2024-04",2469.28,0.0,240.0],["2024-05",2469.28,0.0,240.0],["2024-06",4976.58,2507.3,240.0],["2024-07",2469.28,0.0,240.0],["2024-08",2469.28,0.0,240.0],["2024-09",2469.28,0.0,240.0],["2024-10",2469.28,0.0,240.0],["2024-11",2469.28,0.0,240.0],["2024-12",4948.51,2507.3,240.0],["2025-01",2464.96,0.0,240.0],["2025-02",2464.96,0.0,240.0],["2025-03",2464.96,0.0,240.0],["2025-04",2464.96,0.0,240.0],["2025-05",2458.88,0.0,240.0],["2025-06",4972.26,2507.3,240.0],["2025-07",2464.96,0.0,240.0],["2025-08",2464.96,0.0,240.0],["2025-09",2464.96,0.0,240.0],["2025-10",2464.96,0.0,240.0],["2025-11",2464.96,0.0,240.0],["2025-12",5080.14,2507.3,240.0],["2026-01",2613.85,0.0,240.0],["2026-02",2613.85,0.0,240.0],["2026-03",2613.85,0.0,240.0],["2026-04",2608.11,0.0,240.0],["2026-05",2613.85,0.0,240.0],["2026-06",5276.73,2662.88,240.0],["2026-07",2605.18,0.0,200.0]];
+  const INCOME_SEED=[["2022-07",2093.92,0.0,0.0],["2022-08",2327.74,0.0,0.0],["2022-09",2378.26,0.0,240.0],["2022-10",2378.26,0.0,240.0],["2022-11",2345.75,0.0,240.0],["2022-12",3515.88,1190.83,240.0],["2023-01",2998.46,0.0,240.0],["2023-02",2407.94,0.0,240.0],["2023-03",2416.08,0.0,240.0],["2023-04",2416.08,0.0,240.0],["2023-05",2416.08,0.0,240.0],["2023-06",4843.66,2427.58,240.0],["2023-07",2416.08,0.0,240.0],["2023-08",2416.08,0.0,240.0],["2023-09",2416.08,0.0,240.0],["2023-10",2416.08,0.0,240.0],["2023-11",2416.08,0.0,240.0],["2023-12",4836.26,2447.98,240.0],["2024-01",2467.46,0.0,240.0],["2024-02",2461.11,0.0,240.0],["2024-03",2469.28,0.0,240.0],["2024-04",2469.28,0.0,240.0],["2024-05",2469.28,0.0,240.0],["2024-06",4976.58,2507.3,240.0],["2024-07",2469.28,0.0,240.0],["2024-08",2469.28,0.0,240.0],["2024-09",2469.28,0.0,240.0],["2024-10",2469.28,0.0,240.0],["2024-11",2469.28,0.0,240.0],["2024-12",4948.51,2507.3,240.0],["2025-01",2464.96,0.0,240.0],["2025-02",2464.96,0.0,240.0],["2025-03",2464.96,0.0,240.0],["2025-04",2464.96,0.0,240.0],["2025-05",2458.88,0.0,240.0],["2025-06",4972.26,2507.3,240.0],["2025-07",2464.96,0.0,240.0],["2025-08",2464.96,0.0,240.0],["2025-09",2464.96,0.0,240.0],["2025-10",2464.96,0.0,240.0],["2025-11",2464.96,0.0,240.0],["2025-12",5080.14,2507.3,240.0],["2026-01",2613.85,0.0,240.0],["2026-02",2613.85,0.0,240.0],["2026-03",2613.85,0.0,240.0],["2026-04",2608.11,0.0,240.0],["2026-05",2613.85,0.0,240.0],["2026-06",5276.73,2662.88,240.0],["2026-07",2605.18,0.0,200.0],["2026-08",2605.18,0.0,200.0],["2026-09",2605.18,0.0,200.0],["2026-10",2601.39,0.0,200.0],["2026-11",2590.72,0.0,200.0],["2026-12",2648.60,2648.60,0.0]];
   /* annual gross + IRPF withheld from the Certificado de Retenciones {year:[gross,irpf]} */
   const INCOME_CERT={2023:[41140.54,8783.51],2024:[41541.77,8973.06],2025:[41724.42,9012.50]};
 
@@ -2571,15 +2571,21 @@ body.locked .gate{display:flex}
   function renderIncome(){if(!$('incSvg')||!state)return;
     const list=(Array.isArray(state.income)?state.income:[]).slice().sort((a,b)=>a[0]<b[0]?-1:1);
     if(!list.length)return;
-    const latest=list[list.length-1];
+    /* a month whose regular salary has not landed yet (December holding only the
+       paga extra until its payslip arrives) counts toward the ZF total and shows in
+       the chart, but is not the latest month, not in the 12-month window or the
+       year-ago comparison, and does not make its year a full one */
+    const paid=r=>r[1]-(r[2]||0)-(r[3]||0)>0.5,done=list.filter(paid);
+    const latest=done.length?done[done.length-1]:list[list.length-1];
     const grand=list.reduce((s,r)=>s+r[1],0);
-    set('incZfTotal',eur0(grand));set('incZfSub',ymLabel(list[0][0])+' → '+ymLabel(latest[0])+' · '+list.length+' months · net cash + meal vouchers');set('incZfSince',ymLabel(list[0][0]));
+    set('incZfTotal',eur0(grand));set('incZfSub',ymLabel(list[0][0])+' → '+ymLabel(list[list.length-1][0])+' · '+list.length+' months · net cash + meal vouchers');set('incZfSince',ymLabel(list[0][0]));
     set('incLatest',eur0(latest[1]));set('incLatestSub',ymLabel(latest[0]));
-    const trail=list.slice(-12),trailSum=trail.reduce((s,r)=>s+r[1],0);
+    const trail=done.slice(-12),trailSum=trail.reduce((s,r)=>s+r[1],0);
     set('incTrail',eur0(trailSum));set('incAvg',eur0(trailSum/trail.length));
     const byYear={};list.forEach(r=>{const y=+r[0].slice(0,4);(byYear[y]=byYear[y]||[]).push(r);});
     const years=Object.keys(byYear).map(Number).sort((a,b)=>a-b);
-    let lastFull=null;years.forEach(y=>{if(byYear[y].length>=12)lastFull=y;});
+    const full=y=>byYear[y].length>=12&&byYear[y].every(paid);
+    let lastFull=null;years.forEach(y=>{if(full(y))lastFull=y;});
     if(lastFull){set('incLastYear',eur0(byYear[lastFull].reduce((s,r)=>s+r[1],0)));set('incLastYearSub',lastFull+' · full year');}
     const lp=latest[0].split('-'),prevKey=(+lp[0]-1)+'-'+lp[1],prev=list.find(r=>r[0]===prevKey),yEl=$('incYoY');
     if(prev&&yEl){const g=(latest[1]/prev[1]-1)*100;yEl.textContent=(g>=0?'+':'−')+Math.abs(g).toFixed(1)+'%';yEl.style.color=g>=0?V('--grow'):V('--debt');}
@@ -2588,7 +2594,7 @@ body.locked .gate{display:flex}
     const yb=$('incYearBody');
     if(yb){yb.innerHTML='';years.forEach(y=>{const rows=byYear[y],net=rows.reduce((s,r)=>s+r[1],0),cert=INCOME_CERT[y];
       const tr=document.createElement('tr');
-      tr.innerHTML='<td style="font-weight:500">'+y+(rows.length<12?' <span style="color:var(--muted-2);font-size:10px">partial</span>':'')+'</td>'+
+      tr.innerHTML='<td style="font-weight:500">'+y+(!full(y)?' <span style="color:var(--muted-2);font-size:10px">partial</span>':'')+'</td>'+
         '<td class="r">'+rows.length+'</td><td class="r val">'+eur0(net)+'</td>'+
         '<td class="r val">'+(cert?eur0(cert[0]):'—')+'</td>'+
         '<td class="r val" style="color:var(--debt)">'+(cert?eur0(cert[1]):'—')+'</td>'+
@@ -3234,6 +3240,14 @@ body.locked .gate{display:flex}
     migrateUtilities();
     if(!Array.isArray(state.expenses))state.expenses=clone(EXPENSE_SEED);
     if(!state.incomeV2){state.income=clone(INCOME_SEED);state.incomeV2=true;} /* re-seed once with meal vouchers included */
+    /* INCOME_SEED is the only source of income rows (there is no editor), so keep
+       state.income in step with it: add months it lacks, overwrite months that
+       changed (December's paga extra gains its regular payslip later). A new
+       payslip then needs only its row in INCOME_SEED. Skipped in the demo, whose
+       mirror deliberately carries no income. */
+    if(!demoMode){const _inc=Array.isArray(state.income)?state.income:(state.income=[]);
+      INCOME_SEED.forEach(r=>{const i=_inc.findIndex(x=>x[0]===r[0]);
+        if(i<0)_inc.push(clone(r));else if(JSON.stringify(_inc[i])!==JSON.stringify(r))_inc[i]=clone(r);});}
     /* one-time: mark the property to the TINSA appraisal across the whole net-worth history
        (your 50% of €380.564 = €190.281,85). Adjust each snapshot by its own real-estate delta so it stays consistent with the live figure. */
     if(!state.propRevalV1){

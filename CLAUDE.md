@@ -104,6 +104,19 @@ cloud, then before working locally again copy git's `index.html` back onto the O
   the holdings editor (`openDegiro()`). Never let a raw total be typed for Degiro: the
   *Inside your Degiro account* breakdown would stop summing to the account. The rename /
   delete fields are hidden for it too.
+- **Income (06 Cash flow → Income)** comes from ZF payslips (nóminas) via `INCOME_SEED`
+  rows `[ym, total, extra, vouchers]`: **total = líquido + the €200 Edenred ticket
+  restaurante** (a spendable card, counted as income); `extra` is the paga extra (June
+  and December). There is no editor, so boot **syncs `state.income` to the seed on every
+  load** (adds missing months, overwrites changed ones; skipped in demo) — a new payslip
+  needs only its row. Aug–Nov 2026 added 22 Dec 2026 (líquido 2.405,18 / 2.405,18 /
+  2.401,39 / 2.390,72 as IRPF rose 21,68 → 22,10%). **December 2026 holds only the paga
+  extra (net 2.648,60)** until the regular December payslip arrives: then make the row
+  `["2026-12", líquido + 2648.60 + 200, 2648.60, 200]`. A month whose salary is still
+  missing (total − extra − vouchers ≈ 0) counts in the ZF total and the chart but not as
+  the latest month, the 12‑month window, the year‑ago comparison or a full year.
+  Only amounts go in the repo — **never the NIE, Social Security or CCC numbers** printed
+  on the payslips. The salary history in this public repo was flagged to Simon repeatedly.
 - **Gifts** total €163k (dad €146k + grandmother €17k); €7k (cash + undated) never
   prescribes. ISD prescription = gift date + 30 business days + 4 years (STS 30‑11‑2020).
   **€155k is "safe" ≈ 6 Nov 2028** (all 2023–2024 gifts prescribed) — the Gifts tab has a
